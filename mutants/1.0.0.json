@@ -1,0 +1,51 @@
+{
+  "helpers": {
+    "calculate_missing_item_refund": {
+      "planted": 0,
+      "caught": 0,
+      "mutants": []
+    },
+    "calculate_spoiled_item_credit": {
+      "planted": 1,
+      "caught": 1,
+      "mutants": [
+        {
+          "change": "line 3: 0 -> 1",
+          "caught": true
+        }
+      ]
+    },
+    "validate_meal_swap": {
+      "planted": 0,
+      "caught": 0,
+      "mutants": []
+    },
+    "is_thursday_box_change_on_time": {
+      "planted": 4,
+      "caught": 4,
+      "mutants": [
+        {
+          "change": "line 9: Lt -> LtE",
+          "caught": true
+        },
+        {
+          "change": "line 11: Eq -> NotEq",
+          "caught": true
+        },
+        {
+          "change": "line 12: Lt -> LtE",
+          "caught": true
+        },
+        {
+          "change": "line 12: 18 -> 19",
+          "caught": true
+        }
+      ]
+    }
+  },
+  "planted": 5,
+  "caught": 5,
+  "version": "1.0.0",
+  "order_id": "larkspur-order-1",
+  "run_id": "01a28f57-8be1-7376-83e0-59f7da58d32a"
+}
